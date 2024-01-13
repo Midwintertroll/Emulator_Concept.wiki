@@ -113,7 +113,7 @@ original software.
 V. Financial and Security Considerations
 - Goal: Maximize earnings and solve bug bounties to improve security
 - Provide recipient address and bank details for payouts (Recipient: [∆] with
-Bitcoin address: 3B8btr6pvCARBJgRsXVqpQDwYfAKNtPdYu)
+XXX)
 - Keep in mind laws and regulations specific to Sweden
 
 VI. Borrowed Competence
